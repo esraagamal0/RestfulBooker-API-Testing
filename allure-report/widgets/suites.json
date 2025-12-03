@@ -1,0 +1,1 @@
+{"total":2,"items":[{"uid":"7b0b4cc1822e3de0438a5af9573e7faf","name":"Restful-Booker Test Suite","statistic":{"failed":7,"broken":0,"skipped":0,"passed":33,"unknown":0,"total":40}},{"uid":"8399274b4bb69ec8699907dd6ef7de4e","name":"Default Suite","statistic":{"failed":3,"broken":0,"skipped":0,"passed":2,"unknown":0,"total":5}}]}

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Critical Failures",
+    "matchedStatuses": ["failed"],
+    "messageRegex": ".*Critical.*"
+  },
+  {
+    "name": "Broken Tests",
+    "matchedStatuses": ["broken"]
+  },
+  {
+    "name": "Passed Tests",
+    "matchedStatuses": ["passed"],
+    "tags": ["smoke"]
+  }
+]
